@@ -22,7 +22,7 @@ VIRTURA 不是一个固定编制团队，而是一个去中心化协作网络。
 
 | Name | Current Public Role | Seen In | Profile |
 |---|---|---|---|
-| 钱誉文 Ewan Qian | 视觉艺术 / 场景构成 / 数字艺术 | Drop Flow, TIMER, Observation and Symbiosis | [查看](../artists/ewan-qian.md) |
+| 钱誉文 Ewan Qian | 联合发起人 / 创意负责人 / 媒体艺术与现场视觉 | Drop Flow, TIMER, Observation and Symbiosis | [查看](../artists/ewan-qian.md) |
 | 徐昊 Hao Xu | 电子音乐 / 作曲 | Drop Flow, TIMER | [查看](../artists/hao-xu.md) |
 | 许思慧 Sihui Xu | 交互艺术 / 装置协作 | Drop Flow, TIMER | [查看](../artists/sihui-xu.md) |
 | 沈轩 Shen Xuan | 艺术方向 / 联合创作 | Observation and Symbiosis, Drop Flow | [查看](../artists/xuan-shen.md) |
